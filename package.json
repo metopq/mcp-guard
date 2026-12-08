@@ -1,6 +1,9 @@
 {
-  "name": "mcp-guard",
-  "version": "1.0.0",
+  "name": "@metopq/mcp-guard",
+  "version": "1.0.1",
+  "publishConfig": {
+    "access": "public"
+  },
   "description": "Zero-dependency security, prompt-injection, and schema guardrail CLI & GitHub Action for Model Context Protocol (MCP) servers and AI agent tools.",
   "type": "module",
   "bin": {

@@ -44,7 +44,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Run mcp-guard
         id: mcp_guard
-        uses: metopq/mcp-guard@v1
+        uses: metopq/mcp-guard@v1.0.1
         with:
           path: .
           fail-on: high
@@ -64,19 +64,19 @@ jobs:
 
 ```bash
 # Scan current repository
-npx mcp-guard scan .
+npx @metopq/mcp-guard scan .
 
 # Generate GitHub workflow in .github/workflows/mcp-guard.yml
-npx mcp-guard init
+npx @metopq/mcp-guard init
 
 # Output SARIF 2.1.0 for GitHub Code Scanning
-npx mcp-guard scan . --format sarif --out mcp-guard.sarif
+npx @metopq/mcp-guard scan . --format sarif --out mcp-guard.sarif
 
 # Output clean PR markdown summary
-npx mcp-guard scan . --format markdown --fail-on critical
+npx @metopq/mcp-guard scan . --format markdown --fail-on critical
 
 # List all built-in rules
-npx mcp-guard rules
+npx @metopq/mcp-guard rules
 ```
 
 ### Configuration (`.mcpguardrc.json`)

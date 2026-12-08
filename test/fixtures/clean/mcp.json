@@ -1,0 +1,48 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem@2026.1.0",
+        "./workspace"
+      ],
+      "env": {
+        "WORKSPACE_API_KEY": "${WORKSPACE_API_KEY}"
+      }
+    },
+    "remote-docs": {
+      "url": "https://mcp.example.com/sse",
+      "headers": {
+        "Authorization": "${DOCS_BEARER_TOKEN}"
+      }
+    }
+  },
+  "tools": [
+    {
+      "name": "list_records",
+      "description": "List read-only catalog records filtered by category and bounded result limit.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false
+      },
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "category": {
+            "type": "string",
+            "description": "Category slug to filter.",
+            "enum": ["reports", "metrics", "alerts"]
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Max records to return.",
+            "minimum": 1,
+            "maximum": 100
+          }
+        },
+        "required": ["category"]
+      }
+    }
+  ]
+}

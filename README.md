@@ -122,9 +122,13 @@ For **custom organizational rule packs, private self-hosted CI integrations, or 
 
 ## Support & Donations
 
-If `mcp-guard` helps keep your MCP servers and AI agents safe in CI:
+If `mcp-guard` helps keep your MCP servers and AI agents safe in CI, you can support ongoing development directly via crypto:
 
-- **PayPal:** *Coming soon — maintainer link pending confirmation*
-- **Solana / USDC:** *Coming soon — maintainer address pending confirmation*
+| Network / Asset | Address |
+| :--- | :--- |
+| **USDT (TRC-20)** | `THop3BM8Zz9tJFdLm6wrq3PSVQbcF3Zkyf` |
+| **Solana (SOL)** | `4wRauQXshS9m4Q1hnWRp57HP6A3di12vGLZ3hfwsrH8Q` |
+| **Bitcoin (BTC)** | `1EL2AEqxj5YUsRkDSZfdwHayQ3uKpnBCnJ` |
+| **Ethereum (ETH)** | `0xe22f846b0a26cdaf66d08e99e5fb9a05ebf7684e` |
 
 See [SECURITY.md](./SECURITY.md) for responsible disclosure guidelines.

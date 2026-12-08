@@ -1,5 +1,5 @@
 {
-  "name": "@metopq/mcp-guard",
+  "name": "mcp-guard-audit",
   "version": "1.0.1",
   "publishConfig": {
     "access": "public"
@@ -7,7 +7,8 @@
   "description": "Zero-dependency security, prompt-injection, and schema guardrail CLI & GitHub Action for Model Context Protocol (MCP) servers and AI agent tools.",
   "type": "module",
   "bin": {
-    "mcp-guard": "./bin/mcp-guard.mjs"
+    "mcp-guard": "bin/mcp-guard.mjs",
+    "mcp-guard-audit": "bin/mcp-guard.mjs"
   },
   "main": "./src/index.mjs",
   "exports": {
@@ -42,7 +43,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/metopq/mcp-guard.git"
+    "url": "git+https://github.com/metopq/mcp-guard.git"
   },
   "homepage": "https://github.com/metopq/mcp-guard#readme",
   "bugs": {

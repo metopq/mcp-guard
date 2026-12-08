@@ -64,19 +64,19 @@ jobs:
 
 ```bash
 # Scan current repository
-npx @metopq/mcp-guard scan .
+npx mcp-guard-audit scan .
 
 # Generate GitHub workflow in .github/workflows/mcp-guard.yml
-npx @metopq/mcp-guard init
+npx mcp-guard-audit init
 
 # Output SARIF 2.1.0 for GitHub Code Scanning
-npx @metopq/mcp-guard scan . --format sarif --out mcp-guard.sarif
+npx mcp-guard-audit scan . --format sarif --out mcp-guard.sarif
 
 # Output clean PR markdown summary
-npx @metopq/mcp-guard scan . --format markdown --fail-on critical
+npx mcp-guard-audit scan . --format markdown --fail-on critical
 
 # List all built-in rules
-npx @metopq/mcp-guard rules
+npx mcp-guard-audit rules
 ```
 
 ### Configuration (`.mcpguardrc.json`)

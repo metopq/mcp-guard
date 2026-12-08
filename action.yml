@@ -1,0 +1,51 @@
+name: 'MCP Guard'
+description: 'Zero-dependency security, prompt-injection, and schema guardrail for MCP servers and AI agent tools.'
+author: 'Rashid Equbal (metopq)'
+
+branding:
+  icon: 'shield'
+  color: 'blue'
+
+inputs:
+  path:
+    description: 'Directory or file path to audit'
+    required: false
+    default: '.'
+  fail-on:
+    description: 'Minimum severity to fail CI: critical | high | medium | low | none'
+    required: false
+    default: 'high'
+  sarif-file:
+    description: 'Optional output path for SARIF v2.1.0 report (GitHub Code Scanning)'
+    required: false
+    default: ''
+  ignore-rules:
+    description: 'Comma-separated rule IDs to suppress (e.g. MCP011,MCP012)'
+    required: false
+    default: ''
+  ignore-paths:
+    description: 'Comma-separated relative paths to exclude'
+    required: false
+    default: ''
+  comment-on-pr:
+    description: 'Upsert a concise audit summary comment on pull requests'
+    required: false
+    default: 'false'
+  github-token:
+    description: 'GitHub token for optional PR comment upsert'
+    required: false
+    default: ''
+
+outputs:
+  total-findings:
+    description: 'Total number of MCP findings discovered'
+  critical-count:
+    description: 'Number of critical findings'
+  high-count:
+    description: 'Number of high severity findings'
+  sarif-file:
+    description: 'Path to generated SARIF file if requested'
+
+runs:
+  using: 'node20'
+  main: 'src/github-action.mjs'

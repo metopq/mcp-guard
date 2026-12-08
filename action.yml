@@ -1,4 +1,4 @@
-name: 'MCP Guard'
+name: 'MCP Security & Prompt-Injection Guard'
 description: 'Zero-dependency security, prompt-injection, and schema guardrail for MCP servers and AI agent tools.'
 author: 'Rashid Equbal (metopq)'
 
